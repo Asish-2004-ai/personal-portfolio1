@@ -1,0 +1,54 @@
+[
+  {
+    "title": "𝐇𝐓𝐌𝐋",
+    "imageSrc": "skills/html.png"
+  },
+  {
+    "title": "𝐂𝐒𝐒",
+    "imageSrc": "skills/css.png"
+  },
+  {
+    "title": "𝑱𝒂𝒗𝒂𝑺𝒄𝒓𝒊𝒑𝒕",
+    "imageSrc": "skills/javascript.png"
+  },
+  {
+    "title": "𝑹𝒆𝒂𝒄𝒕",
+    "imageSrc": "skills/react.png"
+  },
+  {
+    "title": "𝑵𝒐𝒅𝒆",
+    "imageSrc": "skills/node.png"
+  },
+  {
+    "title":"𝑭𝒊𝒓𝒆𝒃𝒂𝒔𝒆",
+    "imageSrc":"skills/firebase.png"
+  },
+  {
+    "title": "𝑬𝒙𝒑𝒓𝒆𝒔𝒔 𝑱𝒔",
+    "imageSrc": "skills/th (1).jpg"
+  },
+  {
+    "title": "𝑴𝒐𝒏𝒈𝒐𝑫𝑩",
+    "imageSrc": "skills/mongodb.png"
+  },
+  {
+    "title": "𝐅𝐢𝐠𝐦𝐚",
+    "imageSrc": "skills/figma.png"
+  },
+  {
+    "title": "𝑻𝒚𝒑𝒆𝑺𝒄𝒓𝒊𝒑𝒕",
+    "imageSrc": "skills/ty.jpg"
+  },
+  {
+    "title": "𝑻𝒂𝒊𝒍𝒘𝒊𝒏𝒅",
+    "imageSrc": "skills/tail1.png"
+  },
+  {
+    "title": "𝑮𝒊𝒕𝑯𝒖𝒃",
+    "imageSrc": "skills/git3.png"
+  },
+  {
+    "title": "𝘾++",
+    "imageSrc": "skills/th (3).jpg"
+  }
+]
